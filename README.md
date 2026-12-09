@@ -6,7 +6,7 @@
 ### AI · Cloud · Security · Automation
 
 
-로컬 컴퓨터에서 추가한 내용입니다. 마지막 버전.
+학원에서 작업한 내용입니다..
 
 <br>
 
