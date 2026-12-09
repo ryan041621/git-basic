@@ -6,7 +6,9 @@
 ### AI · Cloud · Security · Automation
 
 
-학원에서 작업한 내용입니다..
+<<<<<<< HEAD
+학원에서/집에서 작업한 내용입니다.
+>>>>>>> origin/main
 
 <br>
 
