@@ -5,7 +5,9 @@
 
 ### AI · Cloud · Security · Automation
 
-로컬 컴퓨터에서 추가한 내용입니다. 로컬에서 재수정
+
+로컬 컴퓨터에서 추가한 내용입니다. 마지막 버전.
+
 <br>
 
 # 🚀 ABOUT ME
