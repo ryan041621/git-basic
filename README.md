@@ -1,42 +1,63 @@
-# 웹 포트폴리오
 
-안녕하세요! 웹 개발자를 꿈꾸는 저의 포트폴리오 페이지에 오신 것을 환영합니다.
+<div align="center">
 
-## 🎯 About Me
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=220&section=header&text=Hello,%20I'm%20Ryan&fontSize=50&fontColor=ffffff)
 
-웹 개발에 대한 열정과 창의성을 바탕으로 사용자 중심의 웹 서비스를 구현하는 것을 목표로 하고 있습니다.
+### AI · Cloud · Security · Automation
 
-## 💻 기술 스택
+<br>
 
-- Frontend: HTML5, CSS3, JavaScript, React
-- Backend: Node.js, Express
-- Database: MongoDB, MySQL
-- Version Control: Git, GitHub
+# 🚀 ABOUT ME
 
-## 🚀 프로젝트
+Learning, Building and Automating.
 
-- 쇼핑몰 웹사이트
-    
-    - React와 Node.js를 활용한 풀스택 프로젝트
-    - 사용자 인증, 상품 관리, 장바구니 기능 구현
-    - 반응형 디자인 적용
-    
-- 일정 관리 앱
-    
-    - React와 MongoDB를 이용한 CRUD 기능 구현
-    - 실시간 데이터 업데이트
-    - 사용자 친화적 UI/UX 디자인
-    
+<br>
 
-## 📚 교육
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:2563EB,100:0F172A&height=2" width="100%"/>
 
-- 컴퓨터공학 전공
-- 웹 개발 부트캠프 수료
+<br>
 
-## 📞 연락처
+# 🛠 TECH STACK
 
-- 이메일: [example@email.com](mailto:example@email.com)
-- GitHub: [github.com/username](http://github.com/username)
-- LinkedIn: [linkedin.com/in/username](http://linkedin.com/in/username)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![NCP](https://img.shields.io/badge/Naver_Cloud-03C75A?style=for-the-badge)
+![AI](https://img.shields.io/badge/AI-7856B8?style=for-the-badge)
+![Security](https://img.shields.io/badge/Cyber_Security-D32F2F?style=for-the-badge&logo=hackthebox&logoColor=white)
 
-함께 일하고 싶으시다면 언제든 연락 주세요!
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:2563EB,100:0F172A&height=2" width="100%"/>
+
+<br>
+
+# 📚 CURRENTLY LEARNING
+
+🎓 **[엔코아] 멀티 에이전트 AI 오케스트레이션 캠프**
+
+*Multi-Agent AI Orchestration Camp*
+
+![AI Agent](https://img.shields.io/badge/AI_Agent-7C3AED?style=for-the-badge)
+![Multi Agent](https://img.shields.io/badge/Multi_Agent-2563EB?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLM-059669?style=for-the-badge)
+![Orchestration](https://img.shields.io/badge/Orchestration-EA580C?style=for-the-badge)
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:2563EB,100:0F172A&height=2" width="100%"/>
+
+<br>
+
+# 📊 GITHUB STATS
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ryan041621&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ryan041621&layout=compact&theme=tokyonight&hide_border=true)
+
+<br>
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=120&section=footer)
+
+</div>
